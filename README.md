@@ -20,6 +20,9 @@
 <p align="center">
   <img src="./docs/lighting/bench.jpg" alt="Bench" width="100%">
 </p>
+<p align="center">
+  <img src="./docs/lighting/full-sign-test.gif" alt="Full sign test in the shop, running Rainbow flow" width="100%">
+</p>
 
 ---
 
